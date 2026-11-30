@@ -1,0 +1,531 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #26352d;
+  background: #ffffff;
+  line-height: 1.7;
+}
+
+section {
+  scroll-margin-top: 85px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+header h2 {
+  color: #087f5b;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #26352d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #087f5b;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+#home {
+  min-height: 580px;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #064e3b,
+    #087f5b,
+    #15966b
+  );
+}
+
+#home > p:first-child {
+  color: #f4c95d;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+#home h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  max-width: 850px;
+  margin-bottom: 22px;
+}
+
+#home p {
+  max-width: 700px;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+#home a {
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+#home button {
+  background: #f4c95d;
+  color: #173d2e;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#home button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+  padding: 85px 12%;
+  text-align: center;
+}
+
+#about h2,
+#programs h2,
+#contact h2 {
+  color: #087f5b;
+  font-size: 34px;
+  margin-bottom: 22px;
+}
+
+#about p {
+  max-width: 850px;
+  margin: 15px auto;
+  font-size: 17px;
+}
+
+/* =========================
+   VISION AND MISSION
+========================= */
+
+#vision-mission {
+  padding: 75px 10%;
+  background: #f0f7f3;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+#vision-mission div {
+  background: white;
+  padding: 35px;
+  border-radius: 10px;
+  border-left: 5px solid #087f5b;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+#vision-mission h2 {
+  color: #087f5b;
+  margin-bottom: 15px;
+  font-size: 27px;
+}
+
+/* =========================
+   PROGRAMS SECTION
+========================= */
+
+#programs {
+  padding: 85px 8%;
+  text-align: center;
+}
+
+#programs > p {
+  margin-bottom: 40px;
+  font-size: 17px;
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: left;
+}
+
+.program-card {
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e0ebe4;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.program-card:hover {
+  transform: translateY(-7px);
+  border-color: #087f5b;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.program-card h3 {
+  color: #087f5b;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+/* CDO MEMBERSHIP REGISTRATION FORM */
+
+.register-section {
+  padding: 70px 20px;
+  background: #f4f8f4;
+  text-align: center;
+}
+
+.register-section h2 {
+  color: #176b3a;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.register-section p {
+  color: #555;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.7;
+}
+
+.register-section form {
+  max-width: 600px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.register-section input,
+.register-section select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.register-section input:focus,
+.register-section select:focus {
+  border-color: #176b3a;
+  box-shadow: 0 0 5px rgba(23, 107, 58, 0.2);
+}
+
+.register-section button {
+  padding: 15px;
+  background: #176b3a;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-section button:hover {
+  background: #c69b35;
+  color: #173b25;
+}
+
+.register-section small {
+  color: #666;
+  line-height: 1.6;
+  font-size: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .register-section {
+    padding: 45px 15px;
+  }
+
+  .register-section h2 {
+    font-size: 25px;
+  }
+
+  .register-section form {
+    padding: 22px 16px;
+  }
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f0f7f3;
+}
+
+#contact p {
+  margin: 12px auto;
+  font-size: 17px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #12372a;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  color: #f4c95d;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+
+@media (max-width: 850px) {
+
+  header {
+    padding: 18px 5%;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  .program-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #home h1 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  #home {
+    min-height: 480px;
+    padding: 70px 20px;
+  }
+
+  #home h1 {
+    font-size: 34px;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  #about,
+  #programs,
+  #contact {
+    padding: 60px 22px;
+  }
+
+  #vision-mission {
+    grid-template-columns: 1fr;
+    padding: 55px 22px;
+  }
+
+  .program-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #about h2,
+  #programs h2,
+  #contact h2 {
+    font-size: 28px;
+  }
+
+  footer h3 {
+    font-size: 19px;
+  }
+}
+
+/* CDO FORM VISIBILITY FIX */
+
+.register-section form {
+  background: #e5f0e7;
+  border: 2px solid #176b3a;
+}
+
+.register-section input,
+.register-section select {
+  background-color: #ffffff;
+  color: #172b20;
+  border: 2px solid #547b60;
+  font-weight: 500;
+}
+
+.register-section input::placeholder {
+  color: #555f58;
+  opacity: 1;
+}
+
+.register-section select {
+  color: #172b20;
+  cursor: pointer;
+}
+
+.register-section select option {
+  background-color: #ffffff;
+  color: #172b20;
+}
+
+.register-section input:focus,
+.register-section select:focus {
+  background-color: #f0fff3;
+  border-color: #0b7138;
+  outline: 2px solid #b5d8bd;
+}
+
+.register-section button {
+  background: #125c30;
+  color: #ffffff;
+}
+
+.register-section small {
+  color: #263d2d;
+  font-weight: 500;
+}
+/* CDO PRIVACY NOTICE */
+
+.privacy-notice {
+  background: #dcebdc;
+  border-left: 5px solid #176b3a;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.privacy-notice strong {
+  color: #14552f;
+  font-size: 15px;
+}
+
+.privacy-notice p {
+  color: #263d2d;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+
+/* PRIVACY CONSENT CHECKBOX */
+
+.register-section .consent-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  color: #173b25;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-section .consent-option input {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  accent-color: #176b3a;
+  cursor: pointer;
+}
+/* FIX NAVIGATION LINK SPACING */
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 10px 8px;
+  margin: 0 5px;
+  white-space: nowrap;
+}
+
